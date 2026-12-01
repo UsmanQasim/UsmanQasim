@@ -173,7 +173,7 @@ def stats(t, P, S, today, phone=False):
     d = Doc(W, 0, t, "")
     pad = 26
     d.text(pad + 4, pad + 30, "On GitHub", "D8", 30, t["text"])
-    note = f"redrawn daily · {day_label(today.isoformat())} {today.year}"
+    note = f"{'live' if S.get('live') else 'redrawn daily'} · {day_label(today.isoformat())} {today.year}"
     if not phone:
         d.text(W - pad - 4, pad + 26, note, "M4", 13, t["muted"], "end")
     since = int(P["since"][:4])

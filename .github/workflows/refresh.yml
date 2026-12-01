@@ -1,15 +1,17 @@
 name: refresh profile cards
 
-# Redraws every card from public GitHub data and commits the result when anything changed.
+# Redraws the card files and README when profile.json or the scripts change, and once a week to keep
+# scripts/state.json fresh: the live card endpoint (api/card.py on Vercel) falls back to it if GitHub can't be read.
 # Needs no secrets: the built-in GITHUB_TOKEN only lifts the REST API rate limit.
 on:
   schedule:
-    - cron: "23 1 * * *"     # daily, 06:23 in Pakistan; off the hour because GitHub delays top-of-hour runs
+    - cron: "23 1 * * 1"     # Mondays, 06:23 in Pakistan; off the hour because GitHub delays top-of-hour runs
   workflow_dispatch:          # "Run workflow" button in the Actions tab
   push:
     paths:
       - "scripts/**"
       - "profile.json"
+      - "requirements.txt"
 
 permissions:
   contents: write
@@ -27,8 +29,8 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: scripts/requirements.txt
-      - run: pip install -r scripts/requirements.txt
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
       # A failed source keeps its saved copy, so the other cards still update; the last step then marks the run red.
       - id: build
         run: python scripts/build.py

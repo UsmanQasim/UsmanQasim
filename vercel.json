@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/card.py": {
+      "maxDuration": 30,
+      "excludeFiles": "{tests/**,assets/**,.github/**,scripts/fixtures/**,**/__pycache__/**}"
+    }
+  }
+}
