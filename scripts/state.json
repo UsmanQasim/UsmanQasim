@@ -1,7 +1,7 @@
 {
  "contrib": {
-  "all_time": 558,
-  "current_streak": 0,
+  "all_time": 568,
+  "current_streak": 2,
   "days": {
    "2020-04-18": 1,
    "2021-11-10": 5,
@@ -142,9 +142,11 @@
    "2026-11-18": 4,
    "2026-11-21": 4,
    "2026-11-26": 10,
-   "2026-11-27": 6
+   "2026-11-27": 6,
+   "2026-11-30": 3,
+   "2026-12-01": 7
   },
-  "last_year": 448,
+  "last_year": 458,
   "longest_streak": 12,
   "window": {
    "2025-11-30": 0,
@@ -512,7 +514,8 @@
    "2026-11-27": 6,
    "2026-11-28": 0,
    "2026-11-29": 0,
-   "2026-11-30": 0
+   "2026-11-30": 3,
+   "2026-12-01": 7
   },
   "year_totals": {
    "2020": 1,
@@ -521,10 +524,10 @@
    "2023": 27,
    "2024": 9,
    "2025": 67,
-   "2026": 434
+   "2026": 444
   }
  },
- "contrib_read": "2026-11-30",
+ "contrib_read": "2026-12-01",
  "repos": {
   "ApnaGhar": {
    "description": "Ghar - Full-Stack Real Estate Marketplace Monorepo: Next.js web & admin consoles, Expo mobile app, and NestJS + Prisma + PostgreSQL API.",
@@ -551,11 +554,11 @@
    "stars": 0
   },
   "Querystorm": {
-   "description": "Querystorm is an interactive system design simulator for building, tuning, and stress-testing cloud architectures in 2D and 3D.",
+   "description": "ArchSim is an interactive system design simulator for building, tuning, and stress-testing cloud architectures in 2D and 3D.",
    "forks": 0,
-   "homepage": "https://archsim-pi.vercel.app",
+   "homepage": "https://querystorm.vercel.app",
    "language": "TypeScript",
-   "pushed": "2026-11-27",
+   "pushed": "2026-12-01",
    "stars": 1
   },
   "Saleheen": {
@@ -571,7 +574,7 @@
    "forks": 0,
    "homepage": "",
    "language": "Python",
-   "pushed": "2026-11-29",
+   "pushed": "2026-12-01",
    "stars": 0
   },
   "ecom-singlepage-next.js": {
@@ -815,9 +818,11 @@
     "2026-11-18": 4,
     "2026-11-21": 4,
     "2026-11-26": 10,
-    "2026-11-27": 6
+    "2026-11-27": 6,
+    "2026-11-30": 3,
+    "2026-12-01": 7
    },
-   "total": 434
+   "total": 444
   }
  }
 }
