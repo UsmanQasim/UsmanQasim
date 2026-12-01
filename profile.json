@@ -73,9 +73,9 @@
       "url": "https://www.chatley.ai/"
     },
     {
-      "id": "archsim",
-      "name": "ArchSim",
-      "repo": "Archsim",
+      "id": "querystorm",
+      "name": "Querystorm",
+      "repo": "Querystorm",
       "icon": "nodes",
       "tint": "cyan",
       "status": "live",
@@ -85,7 +85,7 @@
         "3D",
         "System design"
       ],
-      "url": "https://github.com/UsmanQasim/Archsim"
+      "url": "https://github.com/UsmanQasim/Querystorm"
     },
     {
       "id": "qa",

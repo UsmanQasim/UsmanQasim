@@ -534,14 +534,6 @@
    "pushed": "2026-10-24",
    "stars": 0
   },
-  "Archsim": {
-   "description": "ArchSim is an interactive system design simulator for building, tuning, and stress-testing cloud architectures in 2D and 3D.",
-   "forks": 0,
-   "homepage": "https://archsim-pi.vercel.app",
-   "language": "TypeScript",
-   "pushed": "2026-11-27",
-   "stars": 1
-  },
   "Data-Ingestion-Tool": {
    "description": "High-throughput Data Ingestion & Processing Pipeline Utility",
    "forks": 0,
@@ -557,6 +549,14 @@
    "language": "TypeScript",
    "pushed": "2026-10-25",
    "stars": 0
+  },
+  "Querystorm": {
+   "description": "Querystorm is an interactive system design simulator for building, tuning, and stress-testing cloud architectures in 2D and 3D.",
+   "forks": 0,
+   "homepage": "https://archsim-pi.vercel.app",
+   "language": "TypeScript",
+   "pushed": "2026-11-27",
+   "stars": 1
   },
   "Saleheen": {
    "description": "Creating Islamic Android App in Java For My Semester Project.",
