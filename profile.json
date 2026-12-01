@@ -1,4 +1,5 @@
 {
+  "live_url": "https://usmanqasim-cards.vercel.app",
   "_about": "Hand-kept facts for the profile cards. Numbers that change on their own (contributions, streaks, repos, stars, last push) are fetched by scripts/fetch.py and never typed here. Edit this file and push: the workflow redraws everything.",
   "user": "UsmanQasim",
   "since": "2020-04-18",
